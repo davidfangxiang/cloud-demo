@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/lenovo/.m2/repository/com/alibaba/cloud/spring-cloud-starter-alibaba-nacos-discovery/**)",
+      "Bash(mvn:*)",
+      "Bash(curl:*)",
+      "Read(//e/Java/apache-maven-3.9.11/repo/com/alibaba/cloud/spring-cloud-starter-alibaba-nacos-discovery/2023.0.3.2/**)",
+      "Read(//e/Java/apache-maven-3.9.11/repo/com/alibaba/cloud/spring-cloud-alibaba-dependencies/2023.0.3.2/**)",
+      "Bash(\"E:/Java/apache-maven-3.9.11/bin/mvn\" -s \"E:/Java/apache-maven-3.9.11/conf/settings.xml\" -pl gateway -am dependency:resolve -q 2>&1 | tail -40)",
+      "Bash(rm:*)"
+    ]
+  }
+}
