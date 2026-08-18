@@ -1,15 +1,11 @@
 package com.atguigu.product.controller;
-
-import com.alibaba.nacos.api.exception.NacosException;
 import com.atguigu.product.bean.Product;
 import com.atguigu.product.service.ProductService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
-import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import java.util.concurrent.TimeUnit;
 
 /**
  * ClassName: ProductController
