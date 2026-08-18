@@ -27,6 +27,7 @@ public class ProductController {
     public Product getProduct(@PathVariable("id") Long productId){
         System.out.println("hellogit33322222");
         System.out.println("hellogit6666");
+        System.out.println("hellogit77777");
         Product product = productService.getProductByID(productId);
 
         return  product;
