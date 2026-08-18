@@ -26,6 +26,7 @@ public class ProductController {
     @GetMapping("/product/{id}")
     public Product getProduct(@PathVariable("id") Long productId){
         System.out.println("hellogit33322222");
+        System.out.println("hellogit6666");
         Product product = productService.getProductByID(productId);
 
         return  product;
